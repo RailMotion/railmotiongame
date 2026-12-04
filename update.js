@@ -56,7 +56,7 @@
     button.textContent = "Обновить игру";
     button.addEventListener("click", () => {
       const target = new URL(location.href);
-      target.searchParams.set(" обновление", Date.now().toString());
+      target.searchParams.set("_reload", Date.now().toString());
       location.replace(target.href);
     });
     box.append(text, button);
